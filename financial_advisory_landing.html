@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assessoria Financeira</title>
+  <!-- Tailwind CSS via CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <style>
+    /* Additional styles for subtle enhancements */
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-900">
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 backdrop-blur bg-white/90 border-b border-gray-100">
+    <div class="mx-auto max-w-7xl px-4 py-4 flex items-center justify-between">
+      <a href="#hero" class="flex items-center gap-2 font-semibold text-lg">
+        <!-- Logo icon (replace with your logo or image) -->
+        <span class="inline-block h-6 w-6 bg-indigo-600 text-white rounded-full flex items-center justify-center font-bold">$</span>
+        <span>SeuLogo Finance</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm">
+      <!-- navigation anchors -->
+        <a href="#como-funciona" class="hover:text-indigo-600">Como funciona</a>
+        <a href="#servicos" class="hover:text-indigo-600">Serviços</a>
+        <a href="#provas" class="hover:text-indigo-600">Resultados</a>
+        <a href="#faq" class="hover:text-indigo-600">FAQ</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="#contato" class="hidden sm:inline-block">
+          <span class="border border-indigo-600 text-indigo-600 px-4 py-2 rounded-2xl hover:bg-indigo-50 text-sm">Falar com especialista</span>
+        </a>
+        <a href="#aplicar">
+          <span class="bg-indigo-600 text-white px-4 py-2 rounded-2xl hover:bg-indigo-700 text-sm">Quero meu plano</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="relative overflow-hidden">
+    <div class="mx-auto max-w-7xl px-4 py-20 grid md:grid-cols-2 gap-10 items-center">
+      <!-- Left column: Heading and call to action -->
+      <div>
+        <span class="inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs text-indigo-700 border-indigo-200 bg-indigo-50">
+          <!-- Star icon placeholder -->
+          ★ Sessão Diagnóstico gratuita por tempo limitado
+        </span>
+        <h1 class="mt-4 text-4xl md:text-5xl font-bold leading-tight">
+          Sua rota mais curta para organizar as finanças e investir com segurança
+          <span class="block text-gray-500 text-xl md:text-2xl mt-3">sem planilhas complicadas e sem perder horas estudando.</span>
+        </h1>
+        <ul class="mt-6 space-y-3 text-base">
+          <li class="flex items-start gap-2">✔ Plano sob medida por objetivos e perfil de risco</li>
+          <li class="flex items-start gap-2">✔ Acompanhamento mensal e ajustes contínuos</li>
+          <li class="flex items-start gap-2">✔ Transparência total de custos e decisões</li>
+        </ul>
+        <div class="mt-8 flex flex-col sm:flex-row gap-3">
+          <a href="#aplicar" class="bg-indigo-600 text-white px-6 py-3 rounded-2xl hover:bg-indigo-700 flex items-center justify-center">Quero meu plano agora <span class="ml-2">→</span></a>
+          <a href="#leadmagnet" class="border border-indigo-600 text-indigo-600 px-6 py-3 rounded-2xl hover:bg-indigo-50 flex items-center justify-center">Baixar guia gratuito</a>
+        </div>
+        <div class="mt-6 flex flex-wrap gap-5 text-sm text-gray-600">
+          <span class="flex items-center gap-2">📞 Atendimento humano</span>
+          <span class="flex items-center gap-2">🔒 Dados protegidos</span>
+          <span class="flex items-center gap-2">📈 +XX clientes ativos</span>
+        </div>
+      </div>
+      <!-- Right column: Preview card -->
+      <div class="relative">
+        <div class="aspect-[4/3] w-full rounded-3xl shadow-xl border bg-gradient-to-br from-gray-50 to-gray-100 flex items-center justify-center">
+          <div class="text-center p-8">
+            <p class="text-xs uppercase tracking-wider text-gray-500">Preview do Painel</p>
+            <h3 class="text-2xl font-semibold mt-2">Mapa Financeiro 360°</h3>
+            <p class="mt-2 text-sm text-gray-600">Patrimônio • Risco • Metas • Alocação • Alertas</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features / Dores Section -->
+  <section class="bg-gray-50" aria-labelledby="features-title">
+    <div class="mx-auto max-w-7xl px-4 py-16">
+      <h2 id="features-title" class="text-3xl font-bold text-center md:text-left">Se você se identifica com isso, nós podemos ajudar</h2>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <!-- Feature card 1 -->
+        <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+          <h3 class="text-lg font-semibold mb-2">Plano de Investimentos</h3>
+          <p class="text-sm text-gray-700">Alocação por objetivos, perfil de risco e horizonte de tempo (Brasil & Exterior).</p>
+        </div>
+        <!-- Feature card 2 -->
+        <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+          <h3 class="text-lg font-semibold mb-2">Gestão de Risco</h3>
+          <p class="text-sm text-gray-700">Proteções, reservas, seguros e diversificação inteligente para reduzir volatilidade.</p>
+        </div>
+        <!-- Feature card 3 -->
+        <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+          <h3 class="text-lg font-semibold mb-2">Planejamento Financeiro</h3>
+          <p class="text-sm text-gray-700">Fluxo de caixa, metas, quitação de dívidas e construção de patrimônio no longo prazo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Como funciona Section -->
+  <section id="como-funciona" aria-labelledby="how-title">
+    <div class="mx-auto max-w-7xl px-4 py-16">
+      <h2 id="how-title" class="text-3xl font-bold text-center md:text-left">Como funciona</h2>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <!-- Step 1 -->
+        <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+          <p class="text-xs text-gray-500 mb-1">Passo 01</p>
+          <h3 class="text-lg font-semibold">Diagnóstico 360°</h3>
+          <p class="mt-2 text-sm text-gray-700">Entendemos sua situação atual, objetivos e prazos. Sem custo e sem pressão.</p>
+        </div>
+        <!-- Step 2 -->
+        <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+          <p class="text-xs text-gray-500 mb-1">Passo 02</p>
+          <h3 class="text-lg font-semibold">Plano Sob Medida</h3>
+          <p class="mt-2 text-sm text-gray-700">Desenhamos um plano prático com prioridades, alocação e recomendações concretas.</p>
+        </div>
+        <!-- Step 3 -->
+        <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+          <p class="text-xs text-gray-500 mb-1">Passo 03</p>
+          <h3 class="text-lg font-semibold">Acompanhamento</h3>
+          <p class="mt-2 text-sm text-gray-700">Implementação assistida, checkpoints mensais e ajustes conforme o mercado e sua vida.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Autoridade Section -->
+  <section id="autoridade" class="bg-gray-50" aria-labelledby="authority-title">
+    <div class="mx-auto max-w-7xl px-4 py-16 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <p class="text-xs uppercase tracking-wide text-gray-500">Quem vai te acompanhar</p>
+        <h2 id="authority-title" class="text-3xl font-bold mt-2">[Seu Nome], CFP® (ou cargo/credencial)</h2>
+        <p class="mt-4 text-gray-700">Coloque aqui sua bio curta: experiência, especialidades (ex.: finanças pessoais, investimentos no exterior, previdência, proteção), volume de clientes atendidos e um ponto de diferenciação. Mencione certificações/credenciais relevantes.</p>
+        <div class="mt-6 flex flex-wrap gap-3 text-sm">
+          <span class="inline-flex items-center gap-2 rounded-full border px-3 py-1">🔒 Transparência</span>
+          <span class="inline-flex items-center gap-2 rounded-full border px-3 py-1">📈 Estratégia</span>
+          <span class="inline-flex items-center gap-2 rounded-full border px-3 py-1">⏱ Consistência</span>
+        </div>
+      </div>
+      <div>
+        <div class="bg-white border border-gray-200 rounded-3xl shadow-sm p-6">
+          <h3 class="text-xl font-semibold mb-4">Resultados & Provas</h3>
+          <ul class="space-y-2 text-sm text-gray-700">
+            <li><strong>+XX</strong> famílias/empresas atendidas</li>
+            <li><strong>YY%</strong> dos clientes mantêm o plano após 12 meses</li>
+            <li>Estudos de caso (anônimos) com evolução de patrimônio, quitação de dívidas e metas alcançadas.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Provas / Depoimentos Section -->
+  <section id="provas" aria-labelledby="testimonials-title">
+    <div class="mx-auto max-w-7xl px-4 py-16">
+      <h2 id="testimonials-title" class="text-3xl font-bold text-center md:text-left">O que nossos clientes dizem</h2>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <!-- Testimonial card 1 -->
+        <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+          <p class="italic text-sm text-gray-700">“Coloque um depoimento real curto e específico sobre o benefício obtido. Ex.: organizei as finanças em 30 dias e comecei a investir com confiança.”</p>
+          <div class="mt-4 flex items-center gap-2 text-xs text-gray-500">
+            ★ Cliente verificado
+          </div>
+        </div>
+        <!-- Testimonial card 2 -->
+        <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+          <p class="italic text-sm text-gray-700">“Depoimento de outro cliente, destacando os pontos fortes da assessoria e como foi a experiência.”</p>
+          <div class="mt-4 flex items-center gap-2 text-xs text-gray-500">
+            ★ Cliente verificado
+          </div>
+        </div>
+        <!-- Testimonial card 3 -->
+        <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+          <p class="italic text-sm text-gray-700">“Mais um depoimento breve, evidenciando um resultado alcançado ou a qualidade do serviço.”</p>
+          <div class="mt-4 flex items-center gap-2 text-xs text-gray-500">
+            ★ Cliente verificado
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Serviços / Planos Section -->
+  <section id="servicos" class="bg-gray-50" aria-labelledby="services-title">
+    <div class="mx-auto max-w-7xl px-4 py-16">
+      <h2 id="services-title" class="text-3xl font-bold text-center md:text-left">Escolha o plano ideal para você</h2>
+      <p class="mt-2 text-gray-600 text-center md:text-left">Sem letras miúdas e com total transparência de preços.</p>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <!-- Plan Essencial -->
+        <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+          <div class="flex items-baseline justify-between mb-4">
+            <span class="text-lg font-semibold">Essencial</span>
+            <span class="text-xl font-bold">R$ 297/mês</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-4">Para quem quer começar com o básico bem feito</p>
+          <ul class="space-y-2 text-sm text-gray-700">
+            <li>✔ Onboarding + Plano inicial (1 encontro)</li>
+            <li>✔ Acesso a planilhas e templates</li>
+            <li>✔ Check-in trimestral (30 min)</li>
+            <li>✔ Suporte assíncrono por e-mail</li>
+          </ul>
+          <a href="#aplicar" class="block mt-6 text-center bg-indigo-600 text-white py-2 rounded-2xl hover:bg-indigo-700">Quero o Essencial</a>
+        </div>
+        <!-- Plan Estratégico (highlight) -->
+        <div class="bg-white border-2 border-gray-900 rounded-2xl p-6 shadow-xl transform md:-translate-y-3">
+          <div class="flex items-baseline justify-between mb-4">
+            <span class="text-lg font-semibold">Estratégico</span>
+            <span class="text-xl font-bold">R$ 697/mês</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-4">Para quem busca evolução consistente</p>
+          <ul class="space-y-2 text-sm text-gray-700">
+            <li>✔ Plano completo + Execução assistida</li>
+            <li>✔ Revisões mensais (45–60 min)</li>
+            <li>✔ Acesso a carteira modelo e alertas</li>
+            <li>✔ Canal direto (WhatsApp/Slack)</li>
+          </ul>
+          <a href="#aplicar" class="block mt-6 text-center bg-indigo-600 text-white py-2 rounded-2xl hover:bg-indigo-700">Escolher o Estratégico</a>
+        </div>
+        <!-- Plan Private -->
+        <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+          <div class="flex items-baseline justify-between mb-4">
+            <span class="text-lg font-semibold">Private</span>
+            <span class="text-xl font-bold">Sob consulta</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-4">Para quem precisa de acompanhamento premium</p>
+          <ul class="space-y-2 text-sm text-gray-700">
+            <li>✔ Planejamento patrimonial avançado</li>
+            <li>✔ Estratégias no exterior (quando aplicável)</li>
+            <li>✔ Coordenação com contábil/tributário</li>
+            <li>✔ Atendimento prioritário</li>
+          </ul>
+          <a href="#aplicar" class="block mt-6 text-center bg-indigo-600 text-white py-2 rounded-2xl hover:bg-indigo-700">Falar sobre o Private</a>
+        </div>
+      </div>
+      <p class="mt-4 text-xs text-gray-500 text-center md:text-left">*Valores de referência. Sujeitos a atualização. Planos corporativos sob consulta.</p>
+    </div>
+  </section>
+
+  <!-- Lead Magnet Section -->
+  <section id="leadmagnet" aria-labelledby="leadmagnet-title">
+    <div class="mx-auto max-w-7xl px-4 py-16 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 id="leadmagnet-title" class="text-3xl font-bold">Guia prático: “Primeiros 30 dias de organização financeira”</h2>
+        <p class="mt-3 text-gray-700">Baixe gratuitamente um checklist simples para sair do zero: orçamento, reserva de emergência e primeiros investimentos.</p>
+        <ul class="mt-4 space-y-2 text-sm text-gray-700">
+          <li>✔ Checklist imprimível</li>
+          <li>✔ Planilha básica (Google Sheets)</li>
+          <li>✔ Mini-aulas em vídeo</li>
+        </ul>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl shadow-sm p-6">
+        <form onsubmit="event.preventDefault(); alert('Obrigado! Enviaremos o guia por email em breve.');" class="space-y-4">
+          <div>
+            <label for="nome-guia" class="text-sm font-medium">Nome</label>
+            <input id="nome-guia" type="text" placeholder="Seu nome" class="mt-1 w-full border border-gray-300 rounded-lg p-2" required>
+          </div>
+          <div>
+            <label for="email-guia" class="text-sm font-medium">E-mail</label>
+            <input id="email-guia" type="email" placeholder="voce@email.com" class="mt-1 w-full border border-gray-300 rounded-lg p-2" required>
+          </div>
+          <button type="submit" class="w-full bg-indigo-600 text-white py-2 rounded-2xl hover:bg-indigo-700">Receber guia por e-mail</button>
+          <p class="text-xs text-gray-500 mt-2">Prometemos não enviar spam. Você pode cancelar a assinatura a qualquer momento.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="bg-gray-50" aria-labelledby="faq-title">
+    <div class="mx-auto max-w-7xl px-4 py-16">
+      <h2 id="faq-title" class="text-3xl font-bold text-center md:text-left">Perguntas frequentes</h2>
+      <div class="mt-6 space-y-4">
+        <!-- FAQ item 1 -->
+        <details class="border border-gray-200 rounded-lg p-4 bg-white">
+          <summary class="font-medium cursor-pointer">A assessoria é independente?</summary>
+          <p class="mt-2 text-sm text-gray-700">Sim. Trabalhamos com política de transparência e foco no melhor interesse do cliente (princípios de fiduciary duty). Não recebemos comissões ocultas.</p>
+        </details>
+        <!-- FAQ item 2 -->
+        <details class="border border-gray-200 rounded-lg p-4 bg-white">
+          <summary class="font-medium cursor-pointer">Preciso ter muito dinheiro para começar?</summary>
+          <p class="mt-2 text-sm text-gray-700">Não. O mais importante é ter objetivos claros e disciplina. O plano é ajustado à sua realidade atual e cresce com você.</p>
+        </details>
+        <!-- FAQ item 3 -->
+        <details class="border border-gray-200 rounded-lg p-4 bg-white">
+          <summary class="font-medium cursor-pointer">Vocês fazem recomendação de ativos específicos?</summary>
+          <p class="mt-2 text-sm text-gray-700">Fazemos orientação educacional e estratégica. A decisão final é sempre sua. Quando necessário, indicamos plataformas ou parceiros regulados.</p>
+        </details>
+        <!-- FAQ item 4 -->
+        <details class="border border-gray-200 rounded-lg p-4 bg-white">
+          <summary class="font-medium cursor-pointer">Como funciona o cancelamento?</summary>
+          <p class="mt-2 text-sm text-gray-700">Sem fidelidade. Você pode cancelar quando quiser; pedimos apenas 7 dias de antecedência para organização do time.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA final / Aplicação Section -->
+  <section id="aplicar" aria-labelledby="cta-title">
+    <div class="mx-auto max-w-7xl px-4 py-16 grid md:grid-cols-2 gap-10 items-center">
+      <!-- Left description -->
+      <div>
+        <h2 id="cta-title" class="text-3xl font-bold">Agende sua Sessão Diagnóstico gratuita</h2>
+        <p class="mt-3 text-gray-700">Entenda seu momento, receba recomendações iniciais e veja se faz sentido seguirmos juntos.</p>
+        <ul class="mt-4 space-y-2 text-sm text-gray-700">
+          <li>✔ Sem compromisso</li>
+          <li>✔ 30–40 minutos via vídeo</li>
+          <li>✔ Link do calendário automático</li>
+        </ul>
+      </div>
+      <!-- Application form -->
+      <div class="bg-white border border-gray-200 rounded-2xl shadow-sm p-6">
+        <h3 class="text-xl font-semibold mb-4">Aplicar agora</h3>
+        <form onsubmit="event.preventDefault(); alert('Obrigado! Entraremos em contato em breve.');" class="space-y-4">
+          <div>
+            <label for="nome-aplicar" class="text-sm font-medium">Nome completo</label>
+            <input id="nome-aplicar" type="text" placeholder="Seu nome" class="mt-1 w-full border border-gray-300 rounded-lg p-2" required>
+          </div>
+          <div>
+            <label for="email-aplicar" class="text-sm font-medium">E-mail</label>
+            <input id="email-aplicar" type="email" placeholder="voce@email.com" class="mt-1 w-full border border-gray-300 rounded-lg p-2" required>
+          </div>
+          <div>
+            <label for="fone-aplicar" class="text-sm font-medium">WhatsApp</label>
+            <input id="fone-aplicar" type="text" placeholder="(00) 90000-0000" class="mt-1 w-full border border-gray-300 rounded-lg p-2">
+          </div>
+          <div>
+            <label for="objetivo-aplicar" class="text-sm font-medium">Objetivo financeiro principal</label>
+            <input id="objetivo-aplicar" type="text" placeholder="Ex.: investir melhor / quitar dívidas / aposentadoria" class="mt-1 w-full border border-gray-300 rounded-lg p-2">
+          </div>
+          <button type="submit" class="w-full bg-indigo-600 text-white py-2 rounded-2xl hover:bg-indigo-700">Enviar e abrir calendário</button>
+          <p class="text-xs text-gray-500 mt-2">Ao enviar, você concorda com nossa <a href="#" class="underline">Política de Privacidade</a>.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato Section -->
+  <section id="contato" class="bg-gray-50" aria-labelledby="contact-title">
+    <div class="mx-auto max-w-7xl px-4 py-16 grid md:grid-cols-3 gap-6">
+      <!-- Contact card: Telephone -->
+      <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+        <h4 class="text-sm font-medium flex items-center gap-2">📞 Telefone</h4>
+        <p class="mt-2 text-gray-700">(00) 0000-0000</p>
+      </div>
+      <!-- Contact card: Email -->
+      <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+        <h4 class="text-sm font-medium flex items-center gap-2">📧 E-mail</h4>
+        <p class="mt-2 text-gray-700">contato@seudominio.com</p>
+      </div>
+      <!-- Contact card: WhatsApp -->
+      <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+        <h4 class="text-sm font-medium flex items-center gap-2">💬 WhatsApp</h4>
+        <p class="mt-2 text-gray-700">Clique para iniciar uma conversa</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-gray-100">
+    <div class="mx-auto max-w-7xl px-4 py-10 text-sm text-gray-600">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <p>© <span id="year"></span> SeuNome Assessoria Financeira. Todos os direitos reservados.</p>
+        <div class="flex gap-4">
+          <a href="#" class="underline">Termos de Uso</a>
+          <a href="#" class="underline">Política de Privacidade</a>
+          <a href="#" class="underline">Divulgação de Riscos</a>
+        </div>
+      </div>
+      <p class="mt-4 text-xs">
+        Aviso legal: As informações apresentadas têm caráter educacional e não constituem aconselhamento financeiro individual, oferta, solicitação
+        ou recomendação de compra/venda de ativos. Rentabilidade passada não é garantia de resultados futuros. Decisões de investimento são de sua
+        exclusiva responsabilidade. Consulte sempre os documentos oficiais e, se necessário, profissionais habilitados (ex.: tributário/contábil).
+      </p>
+    </div>
+  </footer>
+
+  <!-- Script to set current year in footer -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const yearSpan = document.getElementById('year');
+      const currentYear = new Date().getFullYear();
+      yearSpan.textContent = currentYear;
+    });
+  </script>
+</body>
+</html>
